@@ -17,6 +17,7 @@ efibootmgr
 firefox
 flatpak
 fox
+gemini-cli
 git
 github-cli
 gitleaks
@@ -59,6 +60,7 @@ noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
 nwg-look
+openai-codex
 openconnect
 otf-font-awesome
 pamixer
