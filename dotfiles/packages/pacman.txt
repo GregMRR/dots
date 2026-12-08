@@ -125,4 +125,5 @@ yazi
 zathura
 zathura-djvu
 zathura-pdf-poppler
+zotero
 zram-generator
