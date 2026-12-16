@@ -1,0 +1,7 @@
+[Unit]
+Description=Back up Claude Code and Codex token usage to GitHub
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/LLM-usage/usage_backup.py

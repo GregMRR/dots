@@ -1,5 +1,5 @@
 [Unit]
-Description=Weekly Claude Code token usage backup
+Description=Weekly Claude Code and Codex token usage backup
 
 [Timer]
 OnCalendar=Mon 10:00
