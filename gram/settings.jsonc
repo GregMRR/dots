@@ -7,6 +7,19 @@
 // custom settings, run `gram: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "ssh_connections": [
+    {
+      "host": "azzurra",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/workspace/gtibone/enstrophy_2DNS"
+          ]
+        }
+      ]
+    }
+  ],
   "buffer_font_weight": 400.0,
   "lsp": {
     "json-language-server": {
