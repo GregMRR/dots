@@ -6,13 +6,14 @@ x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 image/png=sxiv.desktop
 text/julia=app.liten.Gram.desktop
 text/markdown=app.liten.Gram.desktop
+text/plain=app.liten.Gram.desktop
 
 [Added Associations]
 application/pdf=libreoffice-writer.desktop;org.pwmt.zathura-pdf-poppler.desktop;
 application/msword=org.pwmt.zathura.desktop;
 image/vnd.djvu+multipage=firefox.desktop;
 image/jpeg=sxiv.desktop;
-text/plain=libreoffice-calc.desktop;
+text/plain=app.liten.Gram.desktop;libreoffice-calc.desktop;
 image/png=org.pwmt.zathura.desktop;
 application/vnd.wolfram.nb=com.wolfram.Wolfram.14.3.desktop;
 text/julia=app.liten.Gram.desktop;

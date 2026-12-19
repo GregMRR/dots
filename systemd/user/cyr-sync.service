@@ -1,0 +1,6 @@
+[Unit]
+Description=Sync the cyber-research KBs (cyr sync)
+
+[Service]
+Type=oneshot
+ExecStart=/home/greg/.local/bin/cyr sync --auto --quiet

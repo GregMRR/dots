@@ -1,5 +1,5 @@
 [Unit]
-Description=Sync the research knowledge bases every 15 minutes
+Description=Sync the cyber-research KBs every 15 minutes
 
 [Timer]
 OnBootSec=5min

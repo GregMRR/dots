@@ -18,6 +18,17 @@
           ]
         }
       ]
+    },
+    {
+      "host": "desktop",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/home/gtibone"
+          ]
+        }
+      ]
     }
   ],
   "buffer_font_weight": 400.0,
